@@ -47,6 +47,7 @@
 - [Выпуклые функции](unit_calculus/convexity.md)
 - [Интерактивная демонстрация выпуклости и вогнутости](unit_calculus/convexity-widget.md)
 - [Суммы Дарбу и интеграл Римана](unit_calculus/darboux_riemann_widget.md)
+- [Котики и интегралы](unit_calculus/cat_integral_widget.md)
 
 # Математический адвент 2027
 - [День 1](unit_advent/unit_advent_01.md)
