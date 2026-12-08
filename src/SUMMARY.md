@@ -54,6 +54,9 @@
 - [День 2](unit_advent/unit_advent_02.md)
 - [День 3](unit_advent/unit_advent_03.md)
 - [День 4](unit_advent/unit_advent_04.md)
+- [День 5](unit_advent/unit_advent_06.md)
+- [День 6](unit_advent/unit_advent_05.md)
+
 # Дополнительно
 
 - [Литература](bibliography.md)
