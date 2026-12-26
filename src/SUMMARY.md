@@ -56,6 +56,7 @@
 - [День 4](unit_advent/unit_advent_04.md)
 - [День 5](unit_advent/unit_advent_06.md)
 - [День 6](unit_advent/unit_advent_05.md)
+- [C Новым Годом!](unit_advent/AG_2027_review.html)
 
 # Дополнительно
 
